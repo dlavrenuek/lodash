@@ -1,0 +1,30 @@
+test/test.js
+  s_40a4bf6475aa18::t_133d86c0066552 20356-20359,20362-20366,20371,20374,20377,20379,20381,20384,20386-20387,20390
+  s_40a4bf6475aa18::t_90ed987242239a 20388,20391
+  s_40a4bf6475aa18::t_e74fbddbe1c555 20355,20360,20367,20369-20370,20376,20382,20385
+  s_40a4bf6475aa18::t_c085068855f823 20361,20368,20372-20373,20375,20378,20380,20383,20389
+  s_40a4bf6475aa18::t_f2859096c59a53 20392-20393
+lodash.js
+  s_40a4bf6475aa18::t_0f58cc4db35a9a 4048
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "ab6e2689c3346c0379d7409fc1062ec334e7117f",
+  "prompts": {},
+  "humans": {
+    "h_44f8d1c0f2f8c4": {
+      "author": "Dimitri Lavrenük <dimitri.lavrenuek@n8n.io>"
+    }
+  },
+  "sessions": {
+    "s_40a4bf6475aa18": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9ca79d6a-06b6-467b-ad60-a5f2c056a57c",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Dimitri Lavrenük <dimitri.lavrenuek@n8n.io>"
+    }
+  }
+}
